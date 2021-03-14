@@ -6,6 +6,6 @@
 ## Installation
 * Given the Pre Requirements
 * When I install the latest version of the Entando Operator to a specified application namespace
-* The progress reflects on the Entando Operator’s screen in the Openshift WebConsole
-* The installation completes with success
+  * The progress reflects on the Entando Operator’s screen in the Openshift WebConsole
+  * The installation completes with success
 
