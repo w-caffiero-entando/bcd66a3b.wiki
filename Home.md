@@ -8,21 +8,6 @@
 
 # Expectations:
 
-## General Expectations:
-
-* Access to the URL reported on "Networking->Routes"
-* Process completion in reasonable times
-* Progress Indication (Operator’s screen in the Openshift Web Console)
-* The containers deployed are listed among the compliant ones
-
-## Entando Custom Resource Definitions
-
-* Given that I have successfully installed the Entando Operator
-* When I select the “create instance” action on any of the Entando custom resources
-A screen appears with each of the elements on the screen being succinctly documented as to the function of its input element
-
-## DNS
-
-In the test cases requiring it
-
-* A proper test {HOSTNAME} has been registered and propagated
+* [General Expectations](expectations/general)
+* [CRD Expectations](expectatins/crds)
+* [DNS](expectations/dns)
