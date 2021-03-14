@@ -39,6 +39,6 @@ A screen appears with each of the elements on the screen being succinctly docume
 
 ## DNS
 
-In the cases requiring it
+In the test cases requiring it
 
 * A proper test {HOSTNAME} has been registered and propagated
