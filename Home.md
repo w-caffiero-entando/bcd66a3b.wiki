@@ -1,4 +1,6 @@
 
+# Scenarios
+
 ## Scenarios are split in two main categories:
 
 1. [Application Level Operators](Application-Level-Operator) (the operator is installed in the same namespace of the operator)
@@ -20,5 +22,17 @@
 |---|------------|------------|------------------|-------------|-----|
 |C01|ClusterLevel|SINGLE-HOST |SELF-SIGNED-MAN-WC|INTERNAL     |MultiApplication|
 
+# Expectations:
 
+## General Expectations:
 
+* Access to the URL reported on "Networking->Routes"
+* Process completion in reasonable times
+* Progress Indication (Operator’s screen in the Openshift Web Console)
+* The containers deployed are listed among the compliant ones
+
+## Entando Custom Resource Definitions
+
+* Given that I have successfully installed the Entando Operator
+* When I select the “create instance” action on any of the Entando custom resources
+A screen appears with each of the elements on the screen being succinctly documented as to the function of its input element
