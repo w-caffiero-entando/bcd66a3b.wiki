@@ -5,10 +5,7 @@
 1. [Cluster Level Operators](Cluster-Level-Operator)
 
 
-# Application-Level-Operator Scenarios:
-
- 
-
+# Application Level Operator Scenarios:
 
 |# |OPER-MODE |HOST-MODE   |HTTP-MODE       |DB-MODE      |NOTES|
 |--|----------|------------|----------------|-------------|-----|
