@@ -6,13 +6,6 @@
 1. [Application Level Operators](Application-Level-Operator) (the operator is installed in the same namespace of the operator)
 1. [Cluster Level Operators](Cluster-Level-Operator) (the operator is installed in a dedicated namespace)
 
-
-## Cluster Level Operator Scenarios:
-
-| # |OPER-MODE   |HOST-MODE   |HTTP-MODE         |DB-MODE      |NOTES|
-|---|------------|------------|------------------|-------------|-----|
-|C01|ClusterLevel|SINGLE-HOST |SELF-SIGNED-MAN-WC|INTERNAL     |MultiApplication|
-
 # Expectations:
 
 ## General Expectations:
