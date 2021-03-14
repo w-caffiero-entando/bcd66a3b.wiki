@@ -1,4 +1,14 @@
 # Application Level Operator
+
+## Application Level Operator Scenarios:
+
+| # |OPER-MODE   |HOST-MODE   |HTTP-MODE         |DB-MODE      |NOTES|
+|---|------------|------------|------------------|-------------|-----|
+|A01|AppLevel    |SINGLE-HOST |PLAIN             |EMBEDDED     ||
+|A02|AppLevel    |SINGLE-HOST |SELF-SIGNED-MAN   |INTERNAL     ||
+|A03|AppLevel    |SINGLE-HOST |SELF-SIGNED-OS    |INTERNAL     ||
+|A04|AppLevel    |SINGLE-HOST |SELF-SIGNED-MAN   |INTERNAL     ||
+
 ## PreRequirements
 * On the Test Environment Ope> nshift Cluster
 * I can find the Entando Operator under Openshift Web Console / Operators / Operator Hub
