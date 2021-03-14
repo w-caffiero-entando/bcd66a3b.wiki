@@ -1,5 +1,5 @@
 
-# Scenarios
+# SCENARIOS
 
 ## Scenarios are split in two main categories:
 
