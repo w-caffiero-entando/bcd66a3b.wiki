@@ -1,4 +1,4 @@
-# Operator Modes
+# Application Level Operator
 ## APP-NAMESPACE
 ### PreRequirements
 * On the Test Environment Ope> nshift Cluster
